@@ -25,3 +25,7 @@ mysql -uroot -p outpatient < sql/02_queries.sql
 ## 备注
 
 第二个脚本依赖第一个建好的库，先跑 01 再跑 02。
+
+## JDBC 示例
+
+`src/main/java/db/JdbcDemo.java` 用最朴素的 JDBC 读回上面第 3 条查询的结果，跑之前先执行 `sql/01_schema.sql`。
